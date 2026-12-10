@@ -1,0 +1,190 @@
+{
+  "version": "3.0.0",
+  "generalGacha": {
+    "name": "일반 클릭커 가챠",
+    "cost": 100,
+    "currency": "clover",
+    "rates": {
+      "rare": {
+        "label": "레어",
+        "probability": 0.645,
+        "color": "#38bdf8"
+      },
+      "epic": {
+        "label": "에픽",
+        "probability": 0.25,
+        "color": "#c084fc"
+      },
+      "legendary": {
+        "label": "전설",
+        "probability": 0.1,
+        "color": "#facc15"
+      },
+      "secret": {
+        "label": "시크릿",
+        "probability": 0.005,
+        "color": "#f472b6"
+      }
+    },
+    "pools": {
+      "rare": [
+        "single",
+        "eraser",
+        "pencil",
+        "socks",
+        "ballpen",
+        "towel",
+        "mat",
+        "cushion",
+        "book",
+        "crayon",
+        "quad",
+        "cookie",
+        "sandwich",
+        "canjuice",
+        "chair",
+        "aircon",
+        "cloud",
+        "clover",
+        "heart",
+        "star",
+        "clothes",
+        "soccer"
+      ],
+      "epic": [
+        "macaron",
+        "pudding",
+        "cupcake",
+        "sakura",
+        "dog",
+        "cat",
+        "rabbit",
+        "palette",
+        "scissors",
+        "phone",
+        "tv",
+        "moktak",
+        "penguin",
+        "glacier",
+        "soap",
+        "monkey"
+      ],
+      "legendary": [
+        "giant26",
+        "piano",
+        "crown",
+        "acorn",
+        "dubai",
+        "pokeball",
+        "wings"
+      ],
+      "secret": [
+        "polarbear",
+        "unicorn"
+      ]
+    }
+  },
+  "eternal26Gacha": {
+    "name": "26구 클릭커 가챠",
+    "cost": 1000,
+    "currency": "clover",
+    "targetClickerId": "eternal26",
+    "probabilityPercentText": "0.028%",
+    "probabilityRatio": 0.00028
+  },
+  "plantGacha": {
+    "name": "식물 클릭커 랜덤 가챠",
+    "cost": 5,
+    "currency": "plantCoin",
+    "items": [
+      {
+        "id": "three_clover",
+        "name": "세잎클로버",
+        "probability": 0.862,
+        "percentText": "86.2%"
+      },
+      {
+        "id": "four_clover",
+        "name": "네잎클로버",
+        "probability": 0.038,
+        "percentText": "3.8%"
+      },
+      {
+        "id": "gold_clover",
+        "name": "네잎클로버 골드",
+        "probability": 0.05,
+        "percentText": "5%"
+      },
+      {
+        "id": "diamond_clover",
+        "name": "네잎클로버 다이아몬드",
+        "probability": 0.049,
+        "percentText": "4.9%"
+      },
+      {
+        "id": "rainbow_clover",
+        "name": "네잎클로버 레인보우",
+        "probability": 0.001,
+        "percentText": "0.1%"
+      }
+    ]
+  },
+  "christmasCalendar": {
+    "startMonth": 12,
+    "startDay": 10,
+    "endMonth": 12,
+    "endDay": 25,
+    "rewards": [
+      {
+        "day": 10,
+        "id": "snowman",
+        "name": "⛄ 눈사람 클릭커",
+        "grade": "limited"
+      },
+      {
+        "day": 15,
+        "id": "rudolph",
+        "name": "🦌 루돌프 클릭커",
+        "grade": "limited"
+      },
+      {
+        "day": 20,
+        "id": "xmastree",
+        "name": "🎄 트리 클릭커",
+        "grade": "limited"
+      },
+      {
+        "day": 25,
+        "id": "santa",
+        "name": "🎅 산타 클릭커",
+        "grade": "limited"
+      }
+    ]
+  },
+  "seasonalEvents": [
+    {
+      "id": "tteokguk",
+      "name": "🍲 떡국 클릭커",
+      "grade": "limited",
+      "grantMonth": 1,
+      "grantDay": 1,
+      "validPeriod": "매년 1월 1일 ~ 1월 31일 (한 달간)"
+    },
+    {
+      "id": "childrensbear",
+      "name": "🧸 곰돌이 클릭커 (어린이날)",
+      "grade": "eternal",
+      "grantMonth": 5,
+      "grantDay": 5,
+      "validPeriod": "매년 5월 5일 (1일간)"
+    },
+    {
+      "id": "dokdosealion",
+      "name": "🦭 강치 클릭커 (독도의 날)",
+      "grade": "limited",
+      "grantMonth": 10,
+      "grantDay": 25,
+      "validPeriod": "매년 10월 25일 ~ 11월 25일"
+    }
+  ]
+}

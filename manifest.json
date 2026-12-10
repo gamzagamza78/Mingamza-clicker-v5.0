@@ -1,0 +1,17 @@
+{
+  "name": "MINGAMZA CLICKER",
+  "short_name": "MINGAMZA클리커",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1424",
+  "theme_color": "#0f1424",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
